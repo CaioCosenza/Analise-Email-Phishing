@@ -1,0 +1,6 @@
+{
+  "name": "PhishGuard AI-Analyzr",
+  "description": "Professional phishing and threat analyzer. Paste emails or links to detect scams, social engineering patterns, and suspicious domains.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
